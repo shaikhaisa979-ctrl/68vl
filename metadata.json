@@ -1,0 +1,10 @@
+{
+  "name": "Remix براعم المستقبل — روضة اللغة العربية",
+  "description": "برنامج تعليمي تفاعلي لمرحلة الروضة لتعلم الحروف الهجائية العربية عبر الألعاب والفيديوهات والنجوم مع لوحة متزامنة للمعلمة.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cairo", system-ui, -apple-system, sans-serif;
+  --font-sans: "Tajawal", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes cloud-lane-go-right {
+  0% {
+    transform: translateX(-22%);
+  }
+  50% {
+    transform: translateX(22%);
+  }
+  100% {
+    transform: translateX(-22%);
+  }
+}
+
+@keyframes cloud-lane-go-left {
+  0% {
+    transform: translateX(22%);
+  }
+  50% {
+    transform: translateX(-22%);
+  }
+  100% {
+    transform: translateX(22%);
+  }
+}
+
+@keyframes cloud-bob-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.animate-cloud-lane-1 {
+  animation: cloud-lane-go-right 11s ease-in-out infinite;
+}
+
+.animate-cloud-lane-2 {
+  animation: cloud-lane-go-left 13s ease-in-out infinite;
+}
+
+.animate-cloud-lane-3 {
+  animation: cloud-lane-go-right 9.5s ease-in-out infinite;
+  animation-delay: -3.5s;
+}
+
+.animate-cloud-lane-4 {
+  animation: cloud-lane-go-left 12s ease-in-out infinite;
+  animation-delay: -5.5s;
+}
+
+.animate-cloud-bob {
+  animation: cloud-bob-float 3.4s ease-in-out infinite;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
